@@ -1,4 +1,3 @@
-<h1> Welcome to the CSC305_Team16 wiki!
 
 <h2> What is Fitness Rivals?
 
