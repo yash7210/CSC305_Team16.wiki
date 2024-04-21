@@ -26,6 +26,6 @@ The Design of Fitness Rivals can be split up into these parts: The UI Design, Ba
 
 <h3>UI Design
 
-First step of Design included creating a logo for the app which is attached here:  ![logo](https://github.com/yash7210/CSC305_Team16/assets/85038009/e0d51265-adbd-4cc9-b53a-88008daa228b) 
+First step of Design included creating a logo for the app which is attached here:  [Fitness Rivals Official Logo](https://github.com/yash7210/CSC305_Team16/assets/85038009/e0d51265-adbd-4cc9-b53a-88008daa228b) 
 
 <h2> How does Fitness Rivals accomplish its goals?
