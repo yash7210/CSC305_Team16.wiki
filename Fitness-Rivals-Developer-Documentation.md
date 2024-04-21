@@ -41,8 +41,17 @@ The Design of Fitness Rivals can be split up into these parts: The UI Design, Ba
 ### API for Workout Display
 <img width="7797" alt="Welcome to FigJam (3)" src="https://github.com/yash7210/CSC305_Team16/assets/85038009/3e802945-fee0-4cdb-9f47-97d9872c6705">
 
-The workout API was setup using API Ninjas, further documentation on how to use the API can be found here: [API Ninjas Exercise API](https://api-ninjas.com/api/exercises)
 
+The workout API was setup using API Ninjas, further documentation on how to use the API can be found here: [API Ninjas Exercise API](https://api-ninjas.com/api/exercises). 
+
+The steps to setup and use this API are detailed below:
+1. Create an account with API Ninjas 
+2. Get the API key 
+3. Set the API key in the "Header" section of Thunkable's API setup. Also set the URL to https://api.api-ninjas.com/v1/exercises?muscle=
+4. Write the appropriate code to display all the muscle groups and call the respective GET request to receive the exercises for the muscle group in JSON format.  
+
+Currently the Thunkable blocks are used to store the exercises in a list and convert them to objects that can be displayed on Workout Screen 2. On Workout Screen 2 an exercise can be selected to get further information on the type, equipment, difficulty and instructions. This is done by sending out another GET request similar to the above steps but simply displaying different properties of the JSON object. 
+Example: if the user selects abdominals, the URl 
 
 
 <h2> How does Fitness Rivals accomplish its goals?
