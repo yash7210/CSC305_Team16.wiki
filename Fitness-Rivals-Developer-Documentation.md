@@ -22,4 +22,10 @@ In summary, Fitness Rivals serves as a comprehensive solution to the common barr
 
 <h2> What Design Principles underlie Fitness Rivals?
 
+The Design of Fitness Rivals can be split up into these parts: The UI Design, Backend Schema Design, APIs for Workouts and Google Steps, Cloud functions to add friends and post on the feed.
+
+<h3>UI Design
+
+First step of Design included creating a logo for the app which is attached here:  ![logo](https://github.com/yash7210/CSC305_Team16/assets/85038009/e0d51265-adbd-4cc9-b53a-88008daa228b) 
+
 <h2> How does Fitness Rivals accomplish its goals?
