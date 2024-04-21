@@ -24,8 +24,25 @@ In summary, Fitness Rivals serves as a comprehensive solution to the common barr
 
 The Design of Fitness Rivals can be split up into these parts: The UI Design, Backend Schema Design, APIs for Workouts and Google Steps, Cloud functions to add friends and post on the feed.
 
-<h3>UI Design
+### UI Design Specifications
 
-First step of Design included creating a logo for the app which is attached here:  [Fitness Rivals Official Logo](https://github.com/yash7210/CSC305_Team16/assets/85038009/e0d51265-adbd-4cc9-b53a-88008daa228b) 
+1. Logo for the app is attached here:  [Fitness Rivals Official Logo](https://github.com/yash7210/CSC305_Team16/assets/85038009/e0d51265-adbd-4cc9-b53a-88008daa228b). Please use this logo for further development or attach newer versions here for documentation. 
+
+2. The hex color scheme for the screens are: 
+
+   - Welcome Screen, Login Screen, Signup Screen - #81FEC9 (light green), #14D5B0 (darker green)
+
+   - Profile Screen, User Feed, Workout Screen 1, Workout Screen 2, NPS, Friend Screen - #70F7BB (green), #FFFFFF(white)
+
+3. The Google login and Signup Buttons need to follow specifications mentioned in [Google Branding Guidelines](https://developers.google.com/identity/branding-guidelines)
+
+### Backend Schema
+
+### API for Workout Display
+<img width="7797" alt="Welcome to FigJam (3)" src="https://github.com/yash7210/CSC305_Team16/assets/85038009/3e802945-fee0-4cdb-9f47-97d9872c6705">
+
+The workout API was setup using API Ninjas, further documentation on how to use the API can be found here: [API Ninjas Exercise API](https://api-ninjas.com/api/exercises)
+
+
 
 <h2> How does Fitness Rivals accomplish its goals?
