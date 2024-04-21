@@ -12,6 +12,14 @@ Additionally, Fitness Rivals places a strong emphasis on accountability and prog
 
 <h2> What problem does Fitness Rivals solve?
 
+An app like Fitness Rivals addresses several common challenges that individuals often encounter on their fitness journey. Firstly, it tackles the issue of lack of motivation and accountability. Many people struggle to maintain consistency in their workouts and stay motivated over time. By incorporating social features such as friend connections, and leaderboards, Fitness Rivals creates a supportive environment where users can draw inspiration from their peers, engage in friendly competition, and hold each other accountable, thereby increasing adherence to their fitness routines.
+
+Secondly, Fitness Rivals helps users overcome the obstacle of limited variety and guidance in their workouts. Without access to diverse exercise routines or professional guidance, individuals may become bored with their workouts or struggle to achieve their desired results. Fitness Rivals offers users a wide range of exercises tailored to their goals and fitness levels, ensuring they stay engaged and challenged throughout their fitness journey.
+
+Furthermore, Fitness Rivals addresses the challenge of tracking progress and staying informed about one's fitness metrics. Without a systematic way to monitor their activity levels, users may find it difficult to gauge their progress accurately or identify areas for improvement. Fitness Rivals empowers users to track their steps, calories burned, workout frequency, and more, providing valuable insights into their fitness regimen and enabling them to make informed decisions to optimize their health and wellness outcomes.
+
+In summary, Fitness Rivals serves as a comprehensive solution to the common barriers that individuals face when striving to maintain a consistent fitness routine and achieve their wellness goals. By fostering a supportive community, providing diverse workout options, and offering robust progress tracking tools, the app empowers users to overcome obstacles, stay motivated, and make tangible progress on their fitness journey.
+
 <h2> What Design Principles underlie Fitness Rivals?
 
 <h2> How does Fitness Rivals accomplish its goals?
