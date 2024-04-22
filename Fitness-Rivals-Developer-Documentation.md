@@ -68,5 +68,6 @@ Example: if the user selects abdominals, the URl
 
 ### API for Google Steps Tracking 
 
+Guidelines for how to setup the Google Fit API for Android Devices is detailed on the following site: [Google Fit Android](https://developers.google.com/fit/android/get-started). In order for this API to work correctly the user must have both the Fitness Rivals App and the Google Fit App installed on their phone. The exact day from which the step count should begin can also be set by the developer. 
 
 <h2> How does Fitness Rivals accomplish its goals?
