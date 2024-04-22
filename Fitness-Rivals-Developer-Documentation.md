@@ -71,3 +71,44 @@ Example: if the user selects abdominals, the URl
 Guidelines for how to setup the Google Fit API for Android Devices is detailed on the following site: [Google Fit Android](https://developers.google.com/fit/android/get-started). In order for this API to work correctly the user must have both the Fitness Rivals App and the Google Fit App installed on their phone. The exact day from which the step count should begin can also be set by the developer. 
 
 <h2> How does Fitness Rivals accomplish its goals?
+
+
+## Backend Schema
+
+**Wiki: Backend Schema**
+
+When a user signs up for Fitness Rivals using Google, they are assigned a UserID. This UserId, ex. 12345, is used as the name of the object that will store the user's data, which is stored as properties of that UserID object,  and all to be found within the real-time database in Google Firebase. The data found in these properties are **age, heightft, heightin, name, steps, weight, ctr, promoter score, feed, and friends**. The feed and friends properties are the **only** properties under the UserID object that are themselves an object, because the feed and friend object properties store the user's posts and friends as properties under the feed and friends objects. A table will be provided below to help clarify the relationship of the properties found within the UserId object.
+
+**UserId: 12345**
+
+| Property       | Value                                            |
+|----------------|--------------------------------------------------|
+| age            | "21"                                             |
+| heightft       | "6"                                              |
+| heightin       | "0"                                              |
+| name           | "Steven"                                         |
+| steps          | 0                                                |
+| weight         | "150"                                            |
+| ctr            | 0.05                                             |
+| promoter score | 8                                                |
+| feed           |                                                  |
+|                | post1: "Hello"                                   |
+|                | post2: "Just ran"                                |
+|                | post3: "Feeling great after the run!"            |
+|                | post4: "Time for a post-run snack"               |
+| friends        |                                                  |
+|                | friend1: "Alice"                                 |
+|                | friend2: "Bob"                                   |
+|                | friend3: "Charlie"                               |
+|                | friend4: "David"                                 |
+
+
+**Confused by Additional Properties in the UserId Object?**
+
+This portion of the Wiki, authored on 4/16/24, may not share the same properties or the same order of properties as present within the table above. This, however, does not alter the logic being applied. All user data will always be stored as properties under the UserId object found in the RTDB, and if the property needs to store multiple values, such as feed or friends, then the property is created as an object.
+
+
+
+
+
+
