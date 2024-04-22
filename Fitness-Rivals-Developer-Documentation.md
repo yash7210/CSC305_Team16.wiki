@@ -37,7 +37,8 @@ The Design of Fitness Rivals can be split up into these parts: The UI Design, Ba
 3. The Google login and Signup Buttons need to follow specifications mentioned in [Google Branding Guidelines](https://developers.google.com/identity/branding-guidelines)
 
 ### Frontend and Backend Design Schema
-[Fitness Rivals Wiki Contribution (2).pdf](https://github.com/yash7210/CSC305_Team16/files/15065682/Fitness.Rivals.Wiki.Contribution.2.pdf)
+![Frontend Backend Diagram FitnessRivals Wiki](https://github.com/yash7210/CSC305_Team16/assets/123680749/4f157cf1-38cc-4da9-bba2-920b337faa65)
+
 **Frontend:**
 The frontend of Fitness Rivals is where the user interacts with the app. This includes actions like logging in or signing up, providing their personal metrics (such as height, weight, and age) to create their profile, viewing a leaderboard of other user stats, viewing a social feed where users can post their accomplishments, a friend list, adding their step count form Google Fit to their profile, view their own profile, set a profile picture, and selecting workouts they want to do via the Excercises API. The frontend sends requests to the backend for authentication and to fetch or update user data that is stored in the Firebase Real-Time Database.
 
