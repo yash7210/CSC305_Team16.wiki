@@ -66,5 +66,7 @@ The steps to setup and use this API are detailed below:
 Currently the Thunkable blocks are used to store the exercises in a list and convert them to objects that can be displayed on Workout Screen 2. On Workout Screen 2 an exercise can be selected to get further information on the type, equipment, difficulty and instructions. This is done by sending out another GET request similar to the above steps but simply displaying different properties of the JSON object. 
 Example: if the user selects abdominals, the URl 
 
+### API for Google Steps Tracking 
+
 
 <h2> How does Fitness Rivals accomplish its goals?
