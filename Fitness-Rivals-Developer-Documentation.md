@@ -107,7 +107,16 @@ When a user signs up for Fitness Rivals using Google, they are assigned a UserID
 
 This portion of the Wiki, authored on 4/16/24, may not share the same properties or the same order of properties as present within the table above. This, however, does not alter the logic being applied. All user data will always be stored as properties under the UserId object found in the RTDB, and if the property needs to store multiple values, such as feed or friends, then the property is created as an object.
 
+
 <h2> Fitness Rival Screens and Code Blocks Explanation 
+
+
+
+
+
+
+
+
 
 
 
