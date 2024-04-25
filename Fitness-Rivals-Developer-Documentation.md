@@ -109,18 +109,7 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 
 
 <h2> Fitness Rival Screens and Code Blocks Explanation 
-
-
-
-
-
-
-
-
-
-
-
-<img height="400" src = "https://github.com/yash7210/CSC305_Team16/assets/85038009/226c0c68-088b-4c91-b058-b1e1e1ec090d">
+![profile screen](https://github.com/yash7210/CSC305_Team16/assets/85038009/226c0c68-088b-4c91-b058-b1e1e1ec090d)
 
 
 
