@@ -113,6 +113,12 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 1. Login 
 <img width="1058" alt="Welcome to FigJam (4)" src="https://github.com/yash7210/CSC305_Team16/assets/85038009/344b24fe-d9f5-4e70-a081-ecdd39346641">
 
+- **App Variables** for email, password, and userId is initialized. Once signed in, these app variables will store the user's info for these logic credentials.
+
+- **Screen View Metric** is a cloud variable that is added by 1 for login screen views.
+
+- **Google Login API** is then called. If error is returned it will be displayed on the error label. If a proper response is provided, then the app variables for userID and email are set to the appropriate response blocks. Once complete the user is navigated to the profile screen.
+
 2. Signup 
 3. Profile 
 <img height = "400" src = "https://github.com/yash7210/CSC305_Team16/assets/85038009/226c0c68-088b-4c91-b058-b1e1e1ec090d">
