@@ -159,7 +159,7 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 
 2. Within the first chain, we set the const feed with a snapshot to receive the current feed data, extract the postnumbers from the feed keys(each post is labeled post1, post2, ...., postN), find the maximum post number of the keys received, and then generate the new post key by adding the "post" string to an integer one higher than the max post number.
 
-3. A new child is handed to the feed parent with the new post key and the inputString from the request body.
+3. A new child is handed to the feed parent with the new post key and the inputString from the request body. This is where the Firebase RTDB has the string being stored.
 
 4. lastly, we fall into another then chain, where we follow the same procedure as if an input string was not provided. We get the current feed with the new input string and return it as an array.
 
