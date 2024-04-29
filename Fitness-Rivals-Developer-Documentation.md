@@ -125,6 +125,8 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 10. Friends 
 11. Net Promoter Screen
 
+## Cloud Functions
+
 
 
 
