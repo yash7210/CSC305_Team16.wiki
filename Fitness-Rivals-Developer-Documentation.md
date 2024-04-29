@@ -151,6 +151,15 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 
 4. lastly, CORS is used again to allow the response to be shared with any origin, and then "res. status(200).json(feedArray) sends the HTTP response. The program is then closed as the chain off the return statement has been ended.
 
+#### storeString part 3
 
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/04ff480d-8df4-41ff-8ce7-0f6a6443c117)
 
+1. If an inputString **was provided**, we arrive here. Once again, the current feed data is called and we fall into a then chain. 
+
+2. Within the first chain, we set the const feed with a snapshot to receive the current feed data, extract the postnumbers from the feed keys(each post is labeled post1, post2, ...., postN), find the maximum post number of the keys received, and then generate the new post key by adding the "post" string to an integer one higher than the max post number.
+
+3. A new child is handed to the feed parent with the new post key and the inputString from the request body.
+
+4. lastly, we fall into another then chain, where we follow the same procedure as if an input string was not provided. We get the current feed with the new input string and return it as an array.
 
