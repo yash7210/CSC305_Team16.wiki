@@ -127,7 +127,17 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 
 ## Cloud Functions
 
+###storeString(function for feed functionality)
 
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/7610db3d-c690-4ba8-bf24-84cb2258faa8)
+
+- First, the Firebase functions and SDK are employed to allow communication into the RTDB, followed by the implementation of Cross-Origin Resource Sharing(CORS), allowing for a user to call the HTTP request and receive information from another origin(our Firebase RTDB).
+
+- The function is then initialized, with all of its contents wrapped within cors to allow for the requests to be properly managed. After a console log for debugging reasons, a **try-catch** is used. If the request body is a string, it will be parsed into JSON, otherwise, a 400 error occurs while returning the improper body.
+
+- The userId and inputString are then extracted from the body, and if the userId is not provided, the 400 error is sent with the improper body.
+
+- If no errors occur, the program gets the userFeed with the appropriate userID.
 
 
 
