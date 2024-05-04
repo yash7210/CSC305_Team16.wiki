@@ -38,7 +38,7 @@ In summary, Fitness Rivals serves as a comprehensive solution to the common barr
 
 3. The Google login and Signup Buttons need to follow specifications mentioned in [Google Branding Guidelines](https://developers.google.com/identity/branding-guidelines)
 
-<h2> Frontend and Backend Design Schema
+## Frontend and Backend Design Schema
 ![Frontend Backend Diagram FitnessRivals Wiki](https://github.com/yash7210/CSC305_Team16/assets/123680749/4f157cf1-38cc-4da9-bba2-920b337faa65)
 
 **Frontend:**
@@ -50,7 +50,7 @@ Fitness Rivals utilizes Google Firebase for its backend infrastructure. Google F
 **External Services:**
 In addition to Firebase, Fitness Rivals integrates with external services to enhance its functionality. The app fetches workout data from an external Workout API, allowing users to browse and select from a variety of workout options. Integration with Google Fitness enables Fitness Rivals to track users' step counts, providing additional metrics for their fitness goals. This architecture ensures a seamless user experience, with secure authentication, robust data storage, and access to external services for diverse workout options and fitness tracking capabilities.
 
-<h2> API for Workout Display
+## API for Workout Display
 <img width="7797" alt="Welcome to FigJam (3)" src="https://github.com/yash7210/CSC305_Team16/assets/85038009/3e802945-fee0-4cdb-9f47-97d9872c6705">
 
 
@@ -65,11 +65,11 @@ The steps to setup and use this API are detailed below:
 Currently the Thunkable blocks are used to store the exercises in a list and convert them to objects that can be displayed on Workout Screen 2. On Workout Screen 2 an exercise can be selected to get further information on the type, equipment, difficulty and instructions. This is done by sending out another GET request similar to the above steps but simply displaying different properties of the JSON object. 
 Example: if the user selects abdominals, the URl 
 
-<h2> API for Google Steps Tracking 
+## API for Google Steps Tracking 
 
 Guidelines for how to setup the Google Fit API for Android Devices is detailed on the following site: [Google Fit Android](https://developers.google.com/fit/android/get-started). In order for this API to work correctly the user must have both the Fitness Rivals App and the Google Fit App installed on their phone. The exact day from which the step count should begin can also be set by the developer. 
 
-<h2> Backend Schema
+## Backend Schema
 
 **Wiki: Backend Schema**
 
@@ -127,7 +127,7 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 10. Friends 
 11. Net Promoter Screen
 
-<h2> Cloud Functions
+## Cloud Functions
 
 ### storeString(function for feed functionality) part 1
 
