@@ -20,11 +20,7 @@ Furthermore, Fitness Rivals addresses the challenge of tracking progress and sta
 
 In summary, Fitness Rivals serves as a comprehensive solution to the common barriers that individuals face when striving to maintain a consistent fitness routine and achieve their wellness goals. By fostering a supportive community, providing diverse workout options, and offering robust progress tracking tools, the app empowers users to overcome obstacles, stay motivated, and make tangible progress on their fitness journey.
 
-<h2> What Design Principles underlie Fitness Rivals?
-
-The Design of Fitness Rivals can be split up into these parts: The UI Design, Backend Schema Design, APIs for Workouts and Google Steps, Cloud functions to add friends and post on the feed.
-
-### UI Design Specifications
+<h2> UI Design Specifications
 
 1. Logo for the app is attached here:  [Fitness Rivals Official Logo](https://github.com/yash7210/CSC305_Team16/assets/85038009/e0d51265-adbd-4cc9-b53a-88008daa228b). Please use this logo for further development or attach newer versions here for documentation. 
 
@@ -39,7 +35,7 @@ The Design of Fitness Rivals can be split up into these parts: The UI Design, Ba
 
 3. The Google login and Signup Buttons need to follow specifications mentioned in [Google Branding Guidelines](https://developers.google.com/identity/branding-guidelines)
 
-### Frontend and Backend Design Schema
+<h2> Frontend and Backend Design Schema
 ![Frontend Backend Diagram FitnessRivals Wiki](https://github.com/yash7210/CSC305_Team16/assets/123680749/4f157cf1-38cc-4da9-bba2-920b337faa65)
 
 **Frontend:**
@@ -51,7 +47,7 @@ Fitness Rivals utilizes Google Firebase for its backend infrastructure. Google F
 **External Services:**
 In addition to Firebase, Fitness Rivals integrates with external services to enhance its functionality. The app fetches workout data from an external Workout API, allowing users to browse and select from a variety of workout options. Integration with Google Fitness enables Fitness Rivals to track users' step counts, providing additional metrics for their fitness goals. This architecture ensures a seamless user experience, with secure authentication, robust data storage, and access to external services for diverse workout options and fitness tracking capabilities.
 
-### API for Workout Display
+<h2> API for Workout Display
 <img width="7797" alt="Welcome to FigJam (3)" src="https://github.com/yash7210/CSC305_Team16/assets/85038009/3e802945-fee0-4cdb-9f47-97d9872c6705">
 
 
@@ -66,14 +62,11 @@ The steps to setup and use this API are detailed below:
 Currently the Thunkable blocks are used to store the exercises in a list and convert them to objects that can be displayed on Workout Screen 2. On Workout Screen 2 an exercise can be selected to get further information on the type, equipment, difficulty and instructions. This is done by sending out another GET request similar to the above steps but simply displaying different properties of the JSON object. 
 Example: if the user selects abdominals, the URl 
 
-### API for Google Steps Tracking 
+<h2> API for Google Steps Tracking 
 
 Guidelines for how to setup the Google Fit API for Android Devices is detailed on the following site: [Google Fit Android](https://developers.google.com/fit/android/get-started). In order for this API to work correctly the user must have both the Fitness Rivals App and the Google Fit App installed on their phone. The exact day from which the step count should begin can also be set by the developer. 
 
-<h2> How does Fitness Rivals accomplish its goals?
-
-
-## Backend Schema
+<h2> Backend Schema
 
 **Wiki: Backend Schema**
 
@@ -131,7 +124,7 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 10. Friends 
 11. Net Promoter Screen
 
-## Cloud Functions
+<h2> Cloud Functions
 
 ### storeString(function for feed functionality) part 1
 
