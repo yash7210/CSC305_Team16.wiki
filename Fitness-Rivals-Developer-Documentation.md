@@ -22,6 +22,9 @@ In summary, Fitness Rivals serves as a comprehensive solution to the common barr
 
 <h2> UI Design Specifications
 
+
+
+
 1. Logo for the app is attached here:  [Fitness Rivals Official Logo](https://github.com/yash7210/CSC305_Team16/assets/85038009/e0d51265-adbd-4cc9-b53a-88008daa228b). Please use this logo for further development or attach newer versions here for documentation. 
 
 2. The Fitness Rivals official App Icon is: [Fitness Rivals Official App Icon](https://github.com/yash7210/CSC305_Team16/assets/85038009/a2828280-7a09-4402-b14b-48248487c9d3)
