@@ -20,7 +20,7 @@ Furthermore, Fitness Rivals addresses the challenge of tracking progress and sta
 
 In summary, Fitness Rivals serves as a comprehensive solution to the common barriers that individuals face when striving to maintain a consistent fitness routine and achieve their wellness goals. By fostering a supportive community, providing diverse workout options, and offering robust progress tracking tools, the app empowers users to overcome obstacles, stay motivated, and make tangible progress on their fitness journey.
 
-<h2> UI Design Specifications
+## UI Design Specifications
 
 
 
