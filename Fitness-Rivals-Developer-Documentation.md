@@ -130,10 +130,10 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 
 ### 3. Profile 
 
-![image]
-(https://github.com/yash7210/CSC305_Team16/assets/90434593/86d40ccb-fe44-40ec-bd80-1f56c78f00db)
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/77cff215-bb5d-40b5-a50a-7454fc3c3c8a)
 
 **Code Block #1:**
+
 ![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/c0212947-c23d-4b0d-a582-2a5683d235c7)
 
 **Analysis #1:**
@@ -143,6 +143,7 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 - if user does have properties under their userID in the RTDB, then their picture, name, age, and rest of their properties are set to the profile screen UI where those values are required to go. Age and name go to the age and name label for example. profile click-through rate is then incremented by 1 for our analytics.
 
 **Code Block #2:**
+
 ![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/fd48c710-183f-4704-9338-0d7557a44fde)
 
 **Analysis #2:**
@@ -154,6 +155,7 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 ![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/50fcac89-fa3a-45fa-b9c4-eca45de4eb79)
 
 **Code Block #1:**
+
 ![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/e9f96494-891b-495a-ae6a-de7006e7ce71)
 
 **Analysis #1:**
@@ -161,6 +163,7 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 - If userID has no properties, set all user metrics to null. If userID does have properties, set those properties to the values located in the RTDB.
 
 **Code Block #2:**
+
 ![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/7d6dff6d-0daf-4a0d-b8b5-bfde293c242f)
 
 **Analysis #2:**
@@ -169,6 +172,7 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 
 
 **Code Block #3:**
+
 ![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/7976a9a7-0b6f-41df-a818-407204ce678c)
 
 **Analysis #3:**
