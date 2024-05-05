@@ -106,8 +106,10 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 
 ## Fitness Rival Screens and Code Blocks Explanation 
 
-1. Login 
+### 1. Login 
 <img width="1058" alt="Welcome to FigJam (4)" src="https://github.com/yash7210/CSC305_Team16/assets/85038009/344b24fe-d9f5-4e70-a081-ecdd39346641">
+
+**Analysis:**
 
 - **App Variables** for email, password, and userId is initialized. Once signed in, these app variables will store the user's info for these logic credentials.
 
@@ -115,17 +117,72 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 
 - **Google Login API** is then called. If error is returned it will be displayed on the error label. If a proper response is provided, then the app variables for userID and email are set to the appropriate response blocks. Once complete the user is navigated to the profile screen.
 
-2. Signup 
-3. Profile 
-<img height = "400" src = "https://github.com/yash7210/CSC305_Team16/assets/85038009/226c0c68-088b-4c91-b058-b1e1e1ec090d">
-4. Profile Edit 
-5. Leaderboard 
-6. User Feed
-7. Friend Feed
-8. Workout 1 
-9. Workout 2
-10. Friends 
-11. Net Promoter Screen
+### 2. Signup 
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/92bee38f-d976-458a-8bb6-cea53a71046a)
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/6a26c8c3-bdfe-40c9-85b5-8ecb26be5c92)
+
+**Analysis:**
+
+- Increments signupScreenViews as a metric.
+
+- Google_signup function is called when google button is pressed. The function calls the Google API, returning an error if error is returned from API or if successful, sets userID and email to those returned by the API.
+
+### 3. Profile 
+
+![image]
+(https://github.com/yash7210/CSC305_Team16/assets/90434593/86d40ccb-fe44-40ec-bd80-1f56c78f00db)
+
+**Code Block #1:**
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/c0212947-c23d-4b0d-a582-2a5683d235c7)
+
+**Analysis #1:**
+
+- if current user does not have any properties under their userID, the userID is implemented into the RTDB as a cloud variable with properties listed in the object, like image, name, and feed.
+
+- if user does have properties under their userID in the RTDB, then their picture, name, age, and rest of their properties are set to the profile screen UI where those values are required to go. Age and name go to the age and name label for example. profile click-through rate is then incremented by 1 for our analytics.
+
+**Code Block #2:**
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/fd48c710-183f-4704-9338-0d7557a44fde)
+
+**Analysis #2:**
+
+- additional buttons at the bottom of the profile screen simply **navigate** to their respective screens.
+
+### 4. Profile Edit 
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/50fcac89-fa3a-45fa-b9c4-eca45de4eb79)
+
+**Code Block #1:**
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/e9f96494-891b-495a-ae6a-de7006e7ce71)
+
+**Analysis #1:**
+
+- If userID has no properties, set all user metrics to null. If userID does have properties, set those properties to the values located in the RTDB.
+
+**Code Block #2:**
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/7d6dff6d-0daf-4a0d-b8b5-bfde293c242f)
+
+**Analysis #2:**
+
+- if any of the inputs are empty, the error label is set to remind the users that all fields must be filled. If the inputs are not empty, then the values in the RTDB are set to the inputs provided by the user, and the user is navigated back to the profile after the CTR is incremented.
+
+
+**Code Block #3:**
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/7976a9a7-0b6f-41df-a818-407204ce678c)
+
+**Analysis #3:**
+
+- if the user did provide a photo from the library and an error was provided, the error label is set to that error. if the user did provide a photo and it was successful, then their image in the RTDB is set to the file of that image.
+
+
+### 5. Leaderboard 
+### 6. User Feed
+### 7. Friend Feed
+### 8. Workout 1 
+### 9. Workout 2
+### 10. Friends 
+### 11. Net Promoter Screen
 
 ## Cloud Functions
 
