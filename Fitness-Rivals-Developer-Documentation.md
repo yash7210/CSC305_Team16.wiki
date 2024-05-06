@@ -181,14 +181,132 @@ This portion of the Wiki, authored on 4/16/24, may not share the same properties
 
 
 ### 5. Leaderboard 
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/40561e20-3378-41e1-8fc4-66a9e19c0340)
+
+**Code Block #1:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/c55448a8-acd9-4aa7-ab61-172ed2bc0da9)
+
+**Analysis #1:**
+
+- Initialized **type** variable to determine between global or friends leaderboard and set to global by default. Initialized ctr for leaderboard as well.
+
+- CTR is first incremented by 1 once the leaderboard screen opens. In addition, the getLeader cloud function is called with the preset of the global set by the type variable. Then a list is made from the response given by the function if successful.
+
+**Code Block #2:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/15a23e7a-fd6e-404f-bb19-c6e666eb9838)
+
+**Analysis #2:**
+
+- Button clicks that call the cloud function depending on the button clicked, being either the global or friend leaderboard. First, the type variable is handled to the respective button. If the global button is clicked, the cloud function is called just as it was when the screen opened. If the friend button is clicked, the function is called with the UserID attached to the get request URL, and the text response is handed into the list.
+
+
 ### 6. User Feed
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/925da53f-8882-44e3-9b9d-785f7e36a3fa)
+
+**Code Block #1:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/db35d86a-fd6c-4925-8d2f-d595e5359d38)
+
+**Analysis #1:**
+
+- If the userID has a profile image in the properties of the RTDB, the onscreen picture is set. If not, the profile image is set to the default.
+
+- The string is created to send to the post request, with the final string becoming, "["userId": idString"]". With no input string provided, the store_feed_post calls the storeString cloud function. When returned with text, the app variable J is made to a list of the response text with a "," delimiter. From there, the first automatic post is removed and then each item in the list has the quotations removed.
+
+**Code Block #2:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/456aeeaf-8454-4f68-a7c2-09d1d5b572f8)
+
+**Analysis #2:**
+
+- In this case, the feed button is clicked, providing an input string for the storeString function, with the same string format as before. The cloud function will store the string in the user's feed and once completed will treat the text response the same as before.
+
 ### 7. Friend Feed
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/98983382-a6c0-4f63-9ca4-998cb9805338)
+
+**Code Block #1:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/6bffcc99-dbb9-4286-9ff0-9297d78ffdca)
+
+**Analysis #1:**
+
+- The friend_feed page can only be accessed by viewing a friend's profile and clicking on their feed. When that button is clicked, the userID of that friend is stored in the currentFriendID variable. From there, the code follows the same procedure as the first code block of the user feed screen, but the function will be called with the friend Id rather than your userID.
+
 ### 8. Workout 1 
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/a4355422-d5fd-4bef-a4aa-5b23188a6769)
+
+**Code Block #1:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/dd3cbf26-c2be-442a-8770-9952822cd902)
+
+**Analysis #1:**
+
+- First, the list is filled with the possible workouts. The data for these workouts comes from our workout_list data set that stores those possible workouts. Once an item is clicked in this list, an external API is called with the type of workout attached to the URL. The response is transformed into a list variable, **workouts**. Once the response fills the list, we navigate to workoutScreen2.
+
+
 ### 9. Workout 2
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/eb1b28ef-8b76-4f09-8c07-5e6a9cf12081)
+
+**Code Block #1:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/6dd9a012-274d-46fb-95ac-36114b795b4c)
+
+**Analysis #1:**
+
+- After the app variable **workouts** was filled in the previous screen, we set the list on this screen to that variable. Now the list is filled with possible exercises for the muscle group selected on the previous screen. From here, the API can be called once an exercise is chosen from the list, and the exercise info text is filled with the properties provided by the external API, such as type, equipment, difficulty, and instructions.
+
 ### 10. Friends 
-### 11. Net Promoter Screen
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/08cfa92c-b391-4321-aacb-f61e571de8ba)
+
+**Code Block #1:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/85007063-8df3-4193-b82f-ea56aa518f02)
+
+**Analysis #1:**
+
+- This code uses the friendList cloud function. Similar to the feed function, the input for the post request is set up in the format "["userId": idText"]". This will return the friends list for your specific user, sending the response into an ogList made using the friendList2List function that is cleaned into the final list.
+
+**Code Block #2:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/81fdb3a6-db2b-4161-ac6d-3179a07522ee)
+
+**Analysis #2:**
+
+- As mentioned in the previous analysis, the friendList2List function is needed to take the JSON object returned by the cloud function and set it to a thunkable list called ogList by setting j to each item in the object provided and setting j to the ogList.
+
+**Code Block #3:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/81e7042e-e6bc-4ae3-89b6-10ca2823d2c6)
+
+**Analysis #3:**
+
+- This code is used for the popup given when a userID is inputted and the add button is clicked. First, the code scours the RTDB to see if that userId exists and if it does then you are presented with a no or yes button with the provided name to ensure you are adding the right person. If yes, the friend will be added to your friend list and the popup will disappear.
+
+**Code Block #4:**
+
+![image](https://github.com/yash7210/CSC305_Team16/assets/90434593/e5f61025-7ff0-4fa8-bde9-77b3b41fef9f)
+
+**Analysis #4:**
+
+- When a friend has been added and their name is clicked, a new popup will appear. This popup will be of that specific friend's profile, as all of their metrics such as age, name, and height will be added to their respective text boxes by going directly to the properties of that friend in the RTDB.
 
 ## Cloud Functions
+
+### getLeader(function for leaderboard functionality)
+
+- This cloud function is designed to retrieve and sort user data from Firebase Realtime Database. Specifically, it fetches all user's step count and their name, sorts this data in descending order based on the step count, and stores the sorted data in an array. This array is then transmitted to Thunkable upon request. Within Thunkable, the array is seamlessly integrated into a straightforward list format to create a dynamic leaderboard display. This process ensures an efficient and user-friendly presentation of step count rankings.
+
+### friendList(function for friend list functionality)
+
+- For the friends system, we used a WebAPI to call a friendsList cloud function through our Firebase backend in order to retrieve the different lists of friends per user. The friendsList function was designed to request a userID from the Fitness Rivals app, and from there it would parse the JSON object from the request. Using the parsed userID, the function will call upon the child nodes of that ID, in this case: the friends list node. While the friend list node exists and contains items, the function will iterate through the friend list and send each friend on the list back to the Fitness Rivals app as a response. This process allows the friends system to easily retrieve each user’s list of friends and display this friend list as the user accesses their friend system, effectively creating a community of linked users on the app.
 
 ### storeString(function for feed functionality) part 1
 
